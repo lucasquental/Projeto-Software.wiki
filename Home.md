@@ -12,7 +12,7 @@ Guilherme - Sou um jovem paulista de 20 anos, apaixonado pela tecnologia e por t
 
 Lucas - Estudante de Ciência da Computação com uma paixão incrível por Hardware e uma curiosidade gigantesca sobre Servidores. Sempre buscando novas tecnologias e soluções aplicáveis no mundo real.
 
-Descrição: Uma empresa que fornece o serviço de locação de bicicletas por todo o país de forma simples e totalmente digital.
+Descrição: Nossa empresa fornece um serviço de locação de bicicletas por todo o país de forma simples e totalmente digital. Utilizando nosso APP você consegue localizar o bicicletário mais próximo e com apenas alguns toque, sair pedalando pelas ruas da sua cidade!
 
 
 
