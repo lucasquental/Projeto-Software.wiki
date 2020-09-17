@@ -14,8 +14,12 @@ Lista de processos:
         -recebe dinheiro
         -desbloqueia bicicleta
         -bloqueia bicicleta
+
+
 -Financeiro:
         -recebe dados do pagamento
+
+
 -Manutenção:
         -localiza bicicletas defeituosas
         -realoca bicicletas fora de área
