@@ -9,6 +9,8 @@ Lista de processos:
 
 -Sistema:
         -confere usuário
+        -confere senha
         -confere pagamento
+        -recebe dinheiro
         -desbloqueia bicicleta
         -bloqueia bicicleta
