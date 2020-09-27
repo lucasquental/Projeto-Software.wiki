@@ -1,0 +1,1 @@
+![](https://github.com/lucasquental/Projeto-Software/blob/master/Especifica%C3%A7%C3%A3o%20Caso%20De%20Uso.png?raw=true)
