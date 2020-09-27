@@ -17,5 +17,29 @@ Luiz - Aluno do Mackenzie, estudo Ciência da Computação, focado em desenvolvi
 
 Descrição: Nossa empresa fornece um serviço de locação de bicicletas por todo o país de forma simples e totalmente digital. Utilizando nosso APP você consegue localizar o bicicletário mais próximo e com apenas alguns toque, sair pedalando pelas ruas da sua cidade!
 
+Lista de processos:
 
+-Cliente:
+        -faz login
+        -realiza pagamento
+        -pega bicicleta
+        -devolve bicicleta
+
+
+-Sistema:
+        -confere usuário
+        -confere senha
+        -confere pagamento
+        -recebe dinheiro
+        -desbloqueia bicicleta
+        -bloqueia bicicleta
+
+
+-Financeiro:
+        -recebe dados do pagamento
+
+
+-Manutenção:
+        -localiza bicicletas defeituosas
+        -realoca bicicletas fora de área
 
