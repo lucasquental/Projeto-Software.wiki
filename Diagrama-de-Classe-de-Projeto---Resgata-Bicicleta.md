@@ -1,1 +1,1 @@
-.
+![](https://github.com/lucasquental/Projeto-Software/blob/master/DCP-retira_bicicleta.jpg)
