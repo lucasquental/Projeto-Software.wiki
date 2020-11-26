@@ -1,1 +1,1 @@
-.
+![](https://github.com/lucasquental/Projeto-Software/blob/master/DS-retira_bicicleta.jpg)
